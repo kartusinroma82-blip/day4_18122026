@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>StudyFlow</title>
+ <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+ <main class="container">
+ <header>
+ <p class="eyebrow">ЛИЧНОЕ УЧЕБНОЕ ПРОСТРАНСТВО</p>
+ <h1>StudyFlow</h1>
+ <p class="subtitle">Планируй. Выполняй. Развивайся.</p>
+ </header>
+ <section class="panel">
+ <h2>Новая задача</h2>
+ <form id="task-form">
+ <label>Название
+ <input id="title" maxlength="120" required
+ placeholder="Например, изучить FastAPI">
+ </label>
+ <label>Описание
+ <textarea id="description" maxlength="1000"></textarea>
+ </label>
+ <label>Приоритет
+ <select id="priority">
+ <option value="low">Низкий</option>
+ <option value="medium" selected>Обычный</option>
+ <option value="high">Высокий</option>
+ </select>
+ </label>
+ <button type="submit">Добавить задачу</button>
+ </form>
+ <p id="message" role="status"></p>
+ </section>
+ <section>
+ <div class="section-heading">
+ <h2>Мои задачи</h2>
+ <button id="refresh" type="button">Обновить</button>
+ </div>
+ <div id="task-list" class="task-list"></div>
+ </section>
+ </main>
+ <script src="/app.js"></script>
+</body>
+</html>
